@@ -7,8 +7,8 @@ app.use(bodyParser.json());
 
 // Configura tus credenciales de Meta
 const VERIFY_TOKEN = "faby123"; // token de verificación
-const ACCESS_TOKEN = "TU_ACCESS_TOKEN_DE_META";
-const PHONE_NUMBER_ID = "TU_PHONE_NUMBER_ID";
+const ACCESS_TOKEN = "EAA5smOduSY4BPiAlqmYLfSfg34lRVZAIZBin7nqYiljneY2Jg49V3pnYIH6aEiC5gdSimULnZCZBUyFlaQo7akXvysvKdETUHHab8fjUr1E9CcESbDXNjnI6mYpPqiFgXcwcZBYcelpxOnKXpK5KLFOZBDgZChAaLdUZBLQwf1cLKB4ojuQ7R71ZCUA9hMIQTAupgFchjKMXEwsZCCwpFZBPG2EeZBJTX2eZAZCpHThN9QAEotl0r6hAZDZD";
+const PHONE_NUMBER_ID = "782325608302340";
 
 // Endpoint para validación del webhook
 app.get("/webhook", (req, res) => {
